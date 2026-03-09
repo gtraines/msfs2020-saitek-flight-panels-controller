@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="SaitekMSFS.App/SaitekMSFS.App.csproj" />
+  <Project Path="SaitekMSFS.Core/SaitekMSFS.Core.csproj" />
+  <Project Path="SaitekMSFS.Tests/SaitekMSFS.Tests.csproj" />
+</Solution>
