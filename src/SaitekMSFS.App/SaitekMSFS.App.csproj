@@ -1,0 +1,18 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ApplicationIcon />
+    <AssemblyTitle>MSFS 2020 Saitek Flight Panels Controller</AssemblyTitle>
+    <Company>Open Source</Company>
+    <Description>Maps Saitek flight panel input to Microsoft Flight Simulator 2020 via SimConnect.</Description>
+    <PlatformTarget>x64</PlatformTarget>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\SaitekMSFS.Core\SaitekMSFS.Core.csproj" />
+  </ItemGroup>
+
+</Project>
