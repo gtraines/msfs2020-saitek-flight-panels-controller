@@ -35,7 +35,7 @@ All panels share the **Saitek USB Vendor ID `0x06A3`**.
 ## Requirements
 
 - **Windows 10/11 x64**
-- **.NET 8.0 Runtime** – [download here](https://dotnet.microsoft.com/download/dotnet/8.0)
+- **.NET 10 Runtime** – [download here](https://dotnet.microsoft.com/download/dotnet/10.0)
 - **Microsoft Flight Simulator 2020** (installed and running for SimConnect features)
 - **MSFS SDK** (optional, needed only when building from source with SimConnect support)
   - Default install path: `C:\MSFS SDK\SimConnect SDK\lib\managed\`
@@ -57,13 +57,13 @@ All panels share the **Saitek USB Vendor ID `0x06A3`**.
 
 ```bash
 git clone https://github.com/gtraines/msfs2020-saitek-flight-panels-controller.git
-cd msfs2020-saitek-flight-panels-controller/src
+cd msfs2020-saitek-flight-panels-controller
 dotnet build SaitekMSFS.slnx
 ```
 
 Run the tests:
 ```bash
-dotnet test SaitekMSFS.Tests/SaitekMSFS.Tests.csproj
+dotnet test src/SaitekMSFS.Tests/SaitekMSFS.Tests.csproj
 ```
 
 ---
@@ -71,8 +71,8 @@ dotnet test SaitekMSFS.Tests/SaitekMSFS.Tests.csproj
 ## Project Structure
 
 ```
+SaitekMSFS.slnx              Solution file
 src/
-  SaitekMSFS.slnx              Solution file
   SaitekMSFS.Core/             Core library – no UI, no sim dependency
     Constants/                 USB VID/PID constants and HID report sizes
     Devices/                   HID device abstraction (ISaitekDevice, adapters, panel classes)
