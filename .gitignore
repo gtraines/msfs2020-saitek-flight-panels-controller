@@ -252,3 +252,6 @@ publish/
 # Windows shortcuts
 Thumbs.db
 Desktop.ini
+
+**/.git
+**/.git/*
